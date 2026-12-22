@@ -1,0 +1,8 @@
+{
+  "musik": null,
+  "shots": [
+    {"gambar": "gambar/001.png", "audio": "suara/001.mp3", "teks": "Umur sembilan tahun, anak ini disuruh kerja tanpa dibayar.", "gerak": "masuk"},
+    {"gambar": "gambar/002.png", "audio": "suara/002.mp3", "teks": "Anehnya, dia bilang itu pelajaran terbaik.", "gerak": "kanan"},
+    {"gambar": "gambar/003.png", "durasi": 1.5, "gerak": "diam"}
+  ]
+}

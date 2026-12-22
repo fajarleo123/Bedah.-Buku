@@ -1,0 +1,32 @@
+# Judul Buku - Penulis
+
+Buku: Judul Buku
+
+## HOOK
+[V: kejadian paling aneh dari buku]
+Tulis narasi di sini.
+
+## IDE 1: nama ide
+### CERITA
+[V: apa yang terlihat | aset: latar, tokoh]
+Satu blok visual untuk 1-2 kalimat pendek.
+
+### MAKSUD
+[V: ide sebagai benda]
+Narasi.
+
+### BUDI
+[V: Budi mencoba]
+Narasi.
+
+### TAPI
+[V: warung kopi, coretan di balik nota]
+Tapi tunggu dulu.
+
+### PANCINGAN
+[V: gambaran ide berikutnya]
+Pertanyaan?
+
+## PENUTUP
+[V: Budi memilih]
+Narasi.
