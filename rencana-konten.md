@@ -50,9 +50,12 @@ Patokan kasar: penonton rata-rata bertahan ±40% durasi. Ini bukan aturan YouTub
 
 Catat di sini: buku, jumlah permintaan, tanggal.
 
+## Sudah diputuskan
+
+- [x] Gaya gambar: 2D sederhana, digambar lewat kode
+
 ## Belum diputuskan
 
 - [ ] Nama channel
 - [ ] Desain Budi
 - [ ] Suara narator
-- [ ] Gaya gambar

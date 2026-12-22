@@ -38,4 +38,4 @@ Untuk kisah ulama atau kitab, baca `references/seri-islam.md` sebelum mulai. Atu
 
 ## Yang belum dikunci
 
-Desain Budi, suara narator, gaya gambar (2D dari kode, gambar AI, atau 3D), dan nama channel belum diputuskan. Tanyakan saat dibutuhkan, lalu perbarui bagian ini dan `references/visual.md`. Jangan mengarang seolah sudah disetujui.
+Gaya gambar sudah diputuskan: **2D sederhana** (lihat `references/visual.md`). Desain Budi, suara narator, dan nama channel belum diputuskan. Tanyakan saat dibutuhkan, lalu perbarui bagian ini dan `references/visual.md`. Jangan mengarang seolah sudah disetujui.

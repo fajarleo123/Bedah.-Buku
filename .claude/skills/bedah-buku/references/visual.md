@@ -2,6 +2,16 @@
 
 Format 1920x1080, 30 fps.
 
+## Gaya: 2D sederhana (disetujui pengguna, 23 Desember 2026)
+
+Dipilih karena ringan dirender dan mudah dipakai ulang.
+
+- Bentuk dasar, garis luar tebal, warna rata, tanpa tekstur rumit
+- Tokoh digambar lewat kode sebagai bagian terpisah (kepala, mata, badan, tangan), supaya mukanya selalu sama dan bisa digerakkan
+- Gerak cukup: kedip, angguk, angkat tangan, geser, zoom. Tidak perlu gerak bibir atau animasi jalan yang rumit
+- Latar 3-6 bentuk besar. Gambar AI hanya untuk latar yang sulit digambar lewat kode, dan warnanya harus disamakan
+- Jangan menawarkan 3D lagi kecuali pengguna memintanya
+
 ## Ritme
 
 - Menit pertama: ganti gambar tiap 2-4 detik
@@ -22,7 +32,7 @@ Video 27 menit yang kami pelajari diperkirakan cukup dengan ±15 tokoh dan 10-12
 
 ## Budi (usulan, belum disetujui)
 
-Kepala bulat, mata titik, kaus kuning, badan sederhana. Kalau pakai gambar AI, buat satu gambar acuan yang disetujui, lalu lampirkan setiap kali minta pose baru. Kalau digambar lewat kode, pisahkan kepala, badan, tangan, dan mata supaya bisa digerakkan.
+Kepala bulat, mata titik, kaus kuning, badan sederhana.
 
 ## Mengubah ide jadi gambar
 
@@ -34,7 +44,3 @@ Kepala bulat, mata titik, kaus kuning, badan sederhana. Kalau pakai gambar AI, b
 ## Teks
 
 Tambahkan teks lewat kode, bukan lewat AI gambar, karena AI sering salah eja. Maksimal 5 kata di layar selain subtitle.
-
-## Mesin animasi lain milik pengguna
-
-Kalau pengguna mau gaya lebih kaya, ia punya skill animasi lain: `cartoon-3d-short` (kartun dalam dunia 3D) dan `directing-stickman-videos` (stickman). Keduanya di repo terpisah, jadi sambungkan repo itu dulu. Yang pertama dibuat untuk video vertikal ±1 menit, sehingga perlu disesuaikan. Tawarkan sebagai pilihan, jangan menyalin isinya ke sini.
