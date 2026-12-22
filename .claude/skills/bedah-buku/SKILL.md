@@ -7,11 +7,19 @@ description: Membuat video YouTube bedah buku berbahasa Indonesia tanpa tampil w
 
 Video dibangun dari **kisah di dalam buku**. Narator bercerita, penonton penasaran, lalu ide bukunya muncul sebagai jawaban. Bicara ke pengguna dalam bahasa Indonesia yang santai.
 
+## Siapa yang diceritakan
+
+Tokoh utamanya **berganti tiap ide**: penulis bukunya, orang nyata, atau percobaan yang diceritakan di buku. Jangan jadikan video ini biografi penulis. Kisah penulis dipakai kalau memang dramatis, biasanya di hook atau satu ide.
+
 ## Peran Budi
 
-Budi **bukan pusat cerita**. Pusatnya kisah dan ide dari buku. Budi karyawan bergaji UMR yang mencoba ide itu di kehidupan Indonesia, jadi ia muncul sebentar di hook, sekali di tiap ide, dan di penutup. Porsinya paling banyak seperempat naskah. Kalau adegan Budi dihapus dan videonya masih utuh, porsinya sudah pas.
+Budi karyawan bergaji UMR yang muncul **3 kali per video** (disetujui pengguna):
 
-Budi dan bagian "Tapi tunggu dulu" adalah pembeda channel ini dari ringkasan biasa, jadi jangan dihilangkan juga.
+1. Hook: satu kalimat, Budi penasaran
+2. Tengah: Budi mencoba satu ide, sering kali gagal
+3. Penutup: Budi memilih mana yang dipakai
+
+Selebihnya murni kisah dari buku. Bagian "Tapi tunggu dulu" tetap ada di tiap ide dan dibawakan narator, karena itu pembeda channel ini. Setelah 2-3 video, cek grafik retensi: kalau penonton pergi saat Budi muncul, usulkan menghapusnya.
 
 ## Alur kerja
 

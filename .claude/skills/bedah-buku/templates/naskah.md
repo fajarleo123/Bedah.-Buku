@@ -15,10 +15,6 @@ Satu blok visual untuk 1-2 kalimat pendek.
 [V: ide sebagai benda]
 Narasi.
 
-### BUDI
-[V: Budi mencoba]
-Narasi.
-
 ### TAPI
 [V: warung kopi, coretan di balik nota]
 Tapi tunggu dulu.
@@ -26,6 +22,23 @@ Tapi tunggu dulu.
 ### PANCINGAN
 [V: gambaran ide berikutnya]
 Pertanyaan?
+
+## IDE 2: ide yang dicoba Budi
+### CERITA
+[V: ...]
+Narasi.
+
+### MAKSUD
+[V: ...]
+Narasi.
+
+### BUDI
+[V: Budi mencoba, lalu gagal]
+Hanya di satu ide.
+
+### TAPI
+[V: ...]
+Narasi.
 
 ## PENUTUP
 [V: Budi memilih]

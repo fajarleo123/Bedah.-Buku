@@ -20,13 +20,14 @@ Jangan buka dengan salam, perkenalan channel, atau biografi penulis. Penonton me
 
 | Bagian | Isi | Porsi |
 |---|---|---|
-| `CERITA` | Kisah konkret: tokoh, tempat, masalah | ±45% |
+| `CERITA` | Kisah konkret dari buku: penulis, orang nyata, atau percobaan | ±60% |
 | `MAKSUD` | Idenya dalam satu atau dua kalimat sederhana | ±15% |
-| `BUDI` | Budi mencobanya: cicilan motor, kos, warung, paylater | ±20% |
-| `TAPI` | "Tapi tunggu dulu": cocokkah di Indonesia? apa kelemahannya? | ±15% |
+| `TAPI` | Narator: "Tapi tunggu dulu", cocokkah di Indonesia? apa kelemahannya? | ±20% |
 | `PANCINGAN` | Pertanyaan yang jawabannya ada di ide berikutnya | ±5% |
 
-Ubah urutan `BUDI` dan `TAPI` di beberapa ide, dan sesekali biarkan Budi gagal. Kalau setiap ide berpola persis sama, penonton bosan dan channel terlihat seperti hasil template.
+Tambahkan bagian `BUDI` (30-60 detik) di **satu ide saja**, yang paling dekat dengan kehidupan sehari-hari. Di sana ia mencoba idenya dan sebaiknya gagal dulu.
+
+Campur jenis kisahnya: penulis, tokoh terkenal, orang biasa, percobaan ilmiah. Kalau setiap ide berpola persis sama, penonton bosan dan channel terlihat seperti hasil template.
 
 ## Penutup
 

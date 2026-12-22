@@ -3,7 +3,7 @@
 import re, sys
 
 TEMPO = 2.3  # kata per detik; ukur ulang dari audio asli
-WAJIB = ["CERITA", "MAKSUD", "BUDI", "TAPI", "PANCINGAN"]
+WAJIB = ["CERITA", "MAKSUD", "TAPI", "PANCINGAN"]
 
 def kata(t): return re.findall(r"\w[\w'-]*", t)
 
@@ -54,7 +54,14 @@ def main():
 
     porsi = n([b for b in blok if b[1] == "BUDI"]) / total
     print(f"Porsi bagian Budi {porsi:.0%}")
-    if porsi > .25: gagal.append(f"porsi Budi {porsi:.0%}, maksimal 25%")
+    if porsi > .10: gagal.append(f"porsi Budi {porsi:.0%}, maksimal 10%")
+    ide_budi = list(dict.fromkeys(b[0] for b in blok if b[1] == "BUDI"))
+    if len(ide_budi) != 1: gagal.append(f"bagian BUDI ada di {len(ide_budi)} ide, harus tepat 1")
+    for nama in ("HOOK", "PENUTUP"):
+        isi = " ".join(b[3] for b in blok if b[0].upper().startswith(nama)).lower()
+        if isi and "budi" not in kata(isi): gagal.append(f"Budi tidak disebut di {nama}")
+    lain = [k for k, b in enumerate(blok, 1) if b[0].upper().startswith("IDE") and b[1] != "BUDI" and "budi" in kata(b[3].lower())]
+    if lain: ingat.append(f"Budi juga disebut di blok {lain}, cukup 3 kemunculan")
     for k, b in enumerate(blok, 1):
         d = len(kata(b[3])) / TEMPO
         if b[2] is None: gagal.append(f"blok {k} ({b[0]}): narasi tanpa [V: ...]")

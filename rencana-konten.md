@@ -2,7 +2,7 @@
 
 ## Arah channel
 
-Kisah dari buku terkenal, diuji di kehidupan orang Indonesia. Narator bercerita, Budi mencoba, lalu kita jujur soal mana yang cocok dan mana yang tidak.
+Kisah dari buku terkenal, diuji di kehidupan orang Indonesia. Narator bercerita, Budi muncul 3 kali untuk mencoba, lalu kita jujur soal mana yang cocok dan mana yang tidak.
 
 - Video panjang 20-25 menit, 1 per minggu, paling banyak 2
 - Shorts hanya pelengkap: 1-2 potongan per video, diarahkan ke video panjang
