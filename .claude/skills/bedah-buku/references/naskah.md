@@ -25,7 +25,7 @@ Jangan buka dengan salam, perkenalan channel, atau biografi penulis. Penonton me
 | `TAPI` | Narator: "Tapi tunggu dulu", cocokkah di Indonesia? apa kelemahannya? | ±20% |
 | `PANCINGAN` | Pertanyaan yang jawabannya ada di ide berikutnya | ±5% |
 
-Tambahkan bagian `BUDI` (30-60 detik) di **satu ide saja**, yang paling dekat dengan kehidupan sehari-hari. Di sana ia mencoba idenya dan sebaiknya gagal dulu.
+Tambahkan bagian `BUDI` (30-60 detik) di **satu ide saja**, yang paling dekat dengan kehidupan sehari-hari. Situasi dan hasilnya harus berbeda dari episode sebelumnya. Cek tabel "Riwayat Budi" di `rencana-konten.md`, lalu isi baris barunya. Tokoh yang selalu mengalami hal sama dengan akhir sama adalah contoh konten berulang menurut YouTube.
 
 Campur jenis kisahnya: penulis, tokoh terkenal, orang biasa, percobaan ilmiah. Kalau setiap ide berpola persis sama, penonton bosan dan channel terlihat seperti hasil template.
 
@@ -35,6 +35,14 @@ Campur jenis kisahnya: penulis, tokoh terkenal, orang biasa, percobaan ilmiah. K
 2. Kritik terbesar terhadap bukunya, disampaikan adil
 3. Satu hal kecil yang bisa dilakukan penonton hari ini
 4. Tanya buku apa berikutnya
+
+## Posisi narator
+
+Narator adalah **pembaca buku yang kritis**, bukan pakar atau penasihat. Sosok AI yang tampil sebagai ahli dan memberi nasihat keuangan, kesehatan, atau hukum tidak bisa dimonetisasi.
+
+- Pakai: "menurut buku ini", "penulisnya berpendapat", "kritiknya begini"
+- Hindari: "kamu harus beli", "saya sarankan investasi di", "dijamin", "cara cepat kaya"
+- Ajakan di penutup berupa kebiasaan kecil, misalnya mencatat pengeluaran, bukan membeli aset atau berutang
 
 ## Bahasa
 

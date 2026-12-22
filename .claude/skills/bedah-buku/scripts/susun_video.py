@@ -4,6 +4,7 @@ import argparse, json, pathlib, subprocess, sys, tempfile
 
 W, H, FPS = 1920, 1080, 30
 FONT = "Poppins"
+KLIP = {".mp4", ".mov", ".webm", ".mkv"}
 
 def jalan(*a):
     r = subprocess.run([str(x) for x in a], capture_output=True, text=True)
@@ -44,14 +45,19 @@ def main():
         if not s.get("gambar"): sys.exit(f"shot {i}: gambar belum diisi")
         if not s.get("audio") and not s.get("durasi"): sys.exit(f"shot {i}: isi audio atau durasi")
     with tempfile.TemporaryDirectory() as tmp:
-        tmp = pathlib.Path(tmp); t = 0.0; daftar, dialog = [], []
+        tmp = pathlib.Path(tmp); t = diam = 0.0; daftar, dialog = [], []
         for i, s in enumerate(shots):
             if a.sampai and t >= a.sampai: break
             # jeda kecil setelah suara supaya kalimat tidak bertabrakan
             d = max(lama(akar / s["audio"]) + .15 if s.get("audio") else 0, s.get("durasi", 0))
             n = max(round(d * FPS), 1); d = n / FPS
-            v = (f"[0:v]scale={W*2}:{H*2}:force_original_aspect_ratio=increase,crop={W*2}:{H*2},"
-                 f"zoompan={gerak(s.get('gerak', 'masuk'), n)}:d={n}:s={W}x{H}:fps={FPS},setsar=1,format=yuv420p[v];"
+            klip = pathlib.Path(s["gambar"]).suffix.lower() in KLIP
+            diam += 0 if klip else d
+            # klip lebih pendek dari suara: frame terakhir ditahan
+            v = (f"[0:v]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS},"
+                 f"tpad=stop_mode=clone:stop_duration={d},setsar=1,format=yuv420p[v];" if klip else
+                 f"[0:v]scale={W*2}:{H*2}:force_original_aspect_ratio=increase,crop={W*2}:{H*2},"
+                 f"zoompan={gerak(s.get('gerak', 'masuk'), n)}:d={n}:s={W}x{H}:fps={FPS},setsar=1,format=yuv420p[v];") + (
                  f"[1:a]aresample=48000,aformat=channel_layouts=stereo,apad,atrim=0:{d}[a]")
             suara = ["-i", akar / s["audio"]] if s.get("audio") else ["-f", "lavfi", "-i", "anullsrc=r=48000:cl=stereo"]
             keluar = tmp / f"{i:04}.mkv"
@@ -79,5 +85,6 @@ def main():
         vf = "[0:v]null[v]" if a.tanpa_subtitle else f"[0:v]subtitles={tmp / 'sub.ass'}[v]"
         jalan(*cmd, "-filter_complex", f"{vf};{af}", "-map", "[v]", "-map", "[a]", "-t", min(t, a.sampai or t),
               "-c:v", "libx264", "-preset", "medium", "-crf", 19, "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", a.hasil)
+    if diam / t > .4: print(f"INGAT: {diam / t:.0%} durasi berupa gambar diam, target maksimal 40%. Risiko dianggap slideshow.")
     print(f"Selesai: {a.hasil}, {lama(a.hasil):.1f} detik")
 main()

@@ -46,6 +46,14 @@ Semua klaim wajib dirujuk ke kitab dan diperiksa ustadz.
 
 Patokan kasar: penonton rata-rata bertahan ±40% durasi. Ini bukan aturan YouTube.
 
+## Riwayat Budi
+
+Isi tiap episode supaya situasi dan akhirnya tidak berulang.
+
+| Episode | Situasi | Hasil |
+|---|---|---|
+| | | |
+
 ## Permintaan penonton
 
 Catat di sini: buku, jumlah permintaan, tanggal.
@@ -53,6 +61,9 @@ Catat di sini: buku, jumlah permintaan, tanggal.
 ## Sudah diputuskan
 
 - [x] Gaya gambar: 2D sederhana, digambar lewat kode
+- [x] Budi muncul 3 kali, dengan hasil berbeda tiap episode
+- [x] Mayoritas shot bergerak, bukan slideshow
+- [x] Narator adalah pembaca kritis, bukan pakar keuangan
 
 ## Belum diputuskan
 

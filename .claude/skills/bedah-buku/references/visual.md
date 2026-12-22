@@ -12,6 +12,17 @@ Dipilih karena ringan dirender dan mudah dipakai ulang.
 - Latar 3-6 bentuk besar. Gambar AI hanya untuk latar yang sulit digambar lewat kode, dan warnanya harus disamakan
 - Jangan menawarkan 3D lagi kecuali pengguna memintanya
 
+## Bukan slideshow
+
+YouTube menyebut slideshow gambar sebagai contoh konten generik, jadi zoom pada gambar diam saja tidak cukup.
+
+- Target: minimal 60% shot berupa klip dengan tokoh atau benda yang bergerak
+- Gambar diam dengan zoom hanya untuk selingan: benda, angka, peta, teks
+- Gerak harus punya arti: tangan menyerahkan uang, koin bertambah, tokoh menoleh. Bukan goyang terus-menerus
+- Variasikan komposisi dan tempat antar-episode
+
+`susun_video.py` menerima gambar maupun klip (mp4, mov, webm, mkv) di isian `gambar`, dan memberi peringatan kalau gambar diam lebih dari 40%.
+
 ## Ritme
 
 - Menit pertama: ganti gambar tiap 2-4 detik

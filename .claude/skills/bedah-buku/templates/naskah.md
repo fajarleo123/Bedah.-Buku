@@ -33,8 +33,8 @@ Narasi.
 Narasi.
 
 ### BUDI
-[V: Budi mencoba, lalu gagal]
-Hanya di satu ide.
+[V: Budi mencoba, hasilnya ...]
+Hanya di satu ide. Hasilnya beda dari episode sebelumnya.
 
 ### TAPI
 [V: ...]

@@ -16,7 +16,7 @@ Tokoh utamanya **berganti tiap ide**: penulis bukunya, orang nyata, atau percoba
 Budi karyawan bergaji UMR yang muncul **3 kali per video** (disetujui pengguna):
 
 1. Hook: satu kalimat, Budi penasaran
-2. Tengah: Budi mencoba satu ide, sering kali gagal
+2. Tengah: Budi mencoba satu ide. Hasilnya **berbeda tiap episode**: berhasil, gagal, menolak, atau berubah pikiran
 3. Penutup: Budi memilih mana yang dipakai
 
 Selebihnya murni kisah dari buku. Bagian "Tapi tunggu dulu" tetap ada di tiap ide dan dibawakan narator, karena itu pembeda channel ini. Setelah 2-3 video, cek grafik retensi: kalau penonton pergi saat Budi muncul, usulkan menghapusnya.
@@ -32,7 +32,7 @@ Kerjakan berurutan. Berhenti di tanda **[SETUJU]** sampai pengguna menyetujui, k
    Perbaiki sampai tidak ada GAGAL. **[SETUJU]**
 4. **Judul, thumbnail, deskripsi.** Baca `references/kemasan.md`. Beri 3 pilihan judul. **[SETUJU]**
 5. **Suara.** Buat satu berkas audio per blok `[V: ...]`, supaya durasi gambar otomatis mengikuti narasi. Sebutkan biaya sebelum memakai layanan berbayar. **[SETUJU]**
-6. **Gambar.** Baca `references/visual.md`. Pakai ulang aset di `aset/` dulu, baru buat yang kurang. Tunjukkan 3-5 contoh sebelum membuat semuanya. **[SETUJU]**
+6. **Gambar dan gerak.** Baca `references/visual.md`. Video tidak boleh berupa slideshow gambar diam. Pakai ulang aset di `aset/` dulu, baru buat yang kurang. Tunjukkan 3-5 contoh sebelum membuat semuanya. **[SETUJU]**
 7. **Susun video.** Isi `shots.json` (contoh di `templates/shots.json`), lalu:
    `python3 .claude/skills/bedah-buku/scripts/susun_video.py episode/NN-judul/shots.json hasil.mp4`
    Uji 60 detik pertama dulu dengan `--sampai 60`.

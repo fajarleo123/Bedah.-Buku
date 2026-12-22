@@ -15,9 +15,14 @@ YouTube membatasi monetisasi konten generik, berulang, atau hasil template, dan 
 - Paling banyak 1-2 video per minggu
 - Struktur dan adegan divariasikan antar-episode
 - Selalu ada pendapat dan contoh Indonesia
+- Bukan slideshow: lihat `visual.md`
+- Situasi dan akhir cerita Budi berbeda tiap episode
+- Narator bukan pakar: lihat "Posisi narator" di `naskah.md`
+- Setelah 3-5 video, tonton berurutan. Kalau terasa seperti video yang sama, ubah strukturnya
+- Pasang link afiliasi sejak video pertama, supaya tidak bergantung pada iklan
 - Jangan meniru suara atau wajah orang terkenal
 
-Aturan bisa berubah. Cek halaman bantuan YouTube sebelum mengajukan monetisasi.
+Tidak ada jaminan lolos. Aturan bisa berubah, jadi cek [kebijakan monetisasi YouTube](https://support.google.com/youtube/answer/1311392?hl=id) sebelum mengajukan monetisasi.
 
 ## Buku keuangan
 
